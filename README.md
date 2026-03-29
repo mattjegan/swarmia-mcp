@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to Swarmia's Export API. This server allows you to fetch various metrics and reports from Swarmia including pull request metrics, DORA metrics, investment balance reports, software capitalization reports, and effort reporting.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/mattjegan-swarmia-mcp).
+
 ## Features
 
 This MCP server provides access to the following Swarmia Export API endpoints:
